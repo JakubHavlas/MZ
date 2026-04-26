@@ -1,0 +1,21 @@
+		sebevědomí (ano/ne/?)	naučeno(ano/ne)
+1	Shakespeare W. – Hamlet	?	ne
+2	Molière – Lakomec	?	ne
+3	Hugo V. – Chrám Matky boží v Paříži	ano	ne
+4	Poe E. A. – Havran	ne	ne
+5	Gogol N. V. – Revizor	?	ne
+6	Erben K. J. – Kytice	?	ne
+7	Neruda J. – Povídky malostranské	?	ne
+8	Rolland R. – Petr a Lucie	?	ne
+9	Kafka F. – Proměna	?	ne
+10	Remarque E. M. – Na západní frontě klid	ano	ne
+11	Hemingway E. – Komu zvoní hrana	?	ne
+12	Orwell G. – 1984	?	ne
+13	Camus A. – Cizinec	?	ne
+14	Složenicyn A. – Jeden den Ivana Denisoviče	?	ne
+15	Styron W. – Sophiina volba	?	ne
+16	Dyk V. – Krysař	?	ne
+17	Čapek K. – Válka s mloky	?	ne
+18	Nezval V. – Manon Lescaut	?	ne
+19	Hrabal B. – Ostře sledované vlaky	?	ne
+20	Fuks L. – Spalovač mrtvol	?	ne

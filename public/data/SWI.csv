@@ -1,0 +1,26 @@
+id,section,topic,description,confidence,learned
+1,PRG,Diagramy UML,"UML, diagramy, schémata programu, datových struktur, databází",?,ne
+2,PRG,Algoritmus,"Algoritmus, vlastnosti, zápis, algoritmická složitost",?,ne
+3,PRG,Reprezentace dat,"Jednotky, datum, číselné soustavy, znaky, základní a složené typy",ano,ne
+4,PRG,Datové typy a proměnné,"Datové typy, proměnné, statická a dynamická typovost, deklarace, inicializace, reference, imutabilita, referenční a hodnotové, obor platnosti, přetypování",ano,ne
+5,PRG,Programovací jazyky,"Programovací jazyky, překlad jazyka do strojového kódu, multiplatformnost, mezikód, architektura .NET",?,ne
+6,PRG,Událostmi řízené programování,"Návrhové vzory v událostmi řízeném programování, Event, subscriber, publisher, přihlášení a odhlášení",?,ne
+7,PRG,Objektové programování,"Objektové programování (jmenné prostory, dědičnost, zapouzdření, vlastnosti, statika, abstrakce, interface, polymorfismus, přetížení, generika)",ano,ne
+8,PRG,"Chyby, testování a ladění programu","Chyby, testování a ladění programu, výjimky",?,ne
+9,PRG,Databáze,"Databáze, SQL a noSQL, klíče, vazby, integrita dat",ano,ne
+10,PRG,Normalizace databáze,"Normální formy, normalizace a optimalizace, OLTP, OLAP, 0NF, 1NF, 2NF, 3NF, BCNF",ano,ne
+11,PRG,Jazyk SQL,"Jazyk SQL, DDL, DML, DCL, TCL, typy dotazů, integritní omezení, SELECT, WHERE, JOIN, GROUP BY, HAVING, funkce, INSERT, UPDATE, DELETE, CREATE, ALTER, DROP",ano,ne
+12,PRG,Šifrování a kódování,"Šifrování a kódování (šifry, kódy, složitost, moderní metody)",?,ne
+13,PRG,Kryptosystémy,"Kryptosystémy, kryptografie, digitální otisk, digitální podpis, TLS/SSL",ne,ne
+14,PRG,Architektura a komponenty Android aplikací,"Architektura, Kernel, ART, Activity, Service, Broadcast Receiver, Content Provider, Sandbox, Manifest, práva, Intent, Compose, MVVM, Lifecycle",ne,ne
+15,PRG,Návrhové vzory,"Návrhové vzory (vytvářecí; strukturální a behaviorální), výhody a nevýhody",?,ne
+16,WEB,Ověřování identity v prostředí internetu,"Ověřování identity v prostředí internetu, heslo, sociální přihlašování, token, 2fáze, JWT, OAuth2, OpenID",ne,ne
+17,WEB,Návrh a tvorba obsahového webu,"Workflow, UX, UI, SEO, efektivita, responzivita (druhy viewportů)",?,ne
+18,WEB,Webová stránka,"HTML tagy, atributy, struktura stránky, header tagy",?,ne
+19,WEB,CSS kaskáda,"CSS specificita, kaskáda, izolace, konvence (BEM)",?,ne
+20,WEB,Vlastnosti CSS,"CSS jednotky, barvy, proměnné, písma a ligatury",?,ne
+21,WEB,RESTful,"AJAX, REST, JSON, XML, chybové a návratové kódy, vracení dat, Web API, význam metod",?,ne
+22,WEB,ASP.NET,"Návrh webové aplikace ASP.NET, Razor Pages, handlery, Razor syntaxe, služby, konfigurace aplikace",ne,ne
+23,WEB,Webové aplikace,"SPA, MPA, request-response, HTTP(S), návratové kódy, metody http",ne,ne
+24,WEB,Vývoj aplikací v React,"DOM, ShadowDOM, transpilace kódu, JSX, toolchain, funkcionální komponenty, javascript v prohlížeči",ne,ne
+25,WEB,Internet,"Internetové zdroje, URL, MIME type, relativní a absolutní adresa, převod IP a doménová adresa, domény",?,ne

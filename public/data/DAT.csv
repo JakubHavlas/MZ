@@ -1,0 +1,27 @@
+id,section,topic,description,confidence,learned
+1,PRG,Datové typy a pole,"Strukturované datové typy, výčtový typ (enum), pole, vícerozměrná pole, jagged (zubatá) pole",?,ne
+2,PRG,"Kolekce: pole, zásobník, fronta, slovník","Pole, zásobník (stack), fronta (queue), slovník (dictionary)",?,ne
+3,PRG,Podprogramy a lambda funkce,"Funkce, procedury, rekurze, parametry, lambda funkce, obor platnosti proměnné",?,ne
+4,PRG,Souborový systém a streamy,"Struktura souborového systému, práce se soubory (textové, binární), datové proudy (streamy)",ne,ne
+5,PRG,Verzovací systémy: Git a GitHub,"Git, příkazy, větve (branch), GitHub, práce přes CLI, klientské aplikace",ano,ne
+6,PRG,ER model a návrh databáze,"ER model, entita, relace, kandidátní klíč, primární klíč, vztahy 1:1, 1:N, N:M",ano,ne
+7,PRG,SQL – výběr a filtrování dat,"Select, join, where, order, group, having, limit, from, …",?,ne
+8,PRG,Android aplikace v Kotlinu s Jetpack Compose (a lokálním uložištěm),,ne,ne
+9,PRG,Paralelní a asynchronní programování,"Použití, výhody, async/await, thread, Task, Parallel, vracení a předávání dat mezi vlákny, synchronizace",ne,ne
+10,PRG,Spojové struktury a stromy,"Spojové seznamy, ukazatele, stromy (binární strom)",ne,ne
+11,WEB,HTML5 a sémantika,"Struktura stránky, sémantické tagy v HTML5, typografie na webu",?,ne
+12,WEB,Tabulky v HTML a jejich stylování,"Struktura tabulky, vzhled tabulky pomocí CSS, sloučení buněk (rowspan, colspan)",?,ne
+13,WEB,Bootstrap a návrh designu,"Návrh designu ve frameworku Bootstrap, grid systém, komponenty",?,ne
+14,WEB,Flexbox a rozmístění prvků,"Flexbox, zarovnání, rozmístění, mezery",?,ne
+15,WEB,CSS Grid a tvorba layoutu,"CSS Grid, řádky a sloupce, rozmístění oblastí",?,ne
+16,WEB,Pozicování prvků a z-index,"Pozicování: absolutní, relativní, sticky, fixed, obtékání textem, stacking context (z-index)",?,ne
+17,WEB,CSS animace a transformace,"Transformace, přechody, animace klíčových snímků (keyframes)",?,ne
+18,WEB,REST API v ASP.NET,"Implementace Rest API v ASP.NET, routování, controller, metody HTTP (GET, POST, PUT, DELETE)",?,ne
+19,WEB,Razor Pages - zpracování požadavku,"RazorPages, GET a POST požadavky, bindování dat, návratové metody (Redirect, Page)",ne,ne
+20,WEB,ASP.NET Tag Helpers a formuláře,"ASP.NET Tag Helpers, formuláře, vstupní prvky, validace",ne,ne
+21,WEB,React – komponenty a props,"React komponenty (funkcionální), props, předávání callback funkcí",?,ne
+22,WEB,"React – hooks (useState, useEffect aj.)","React hooks: useId, useState, useRef, useEffect",?,ne
+23,WEB,React Router,"React Router, routování mezi stránkami, BrowserRouter, Route, Link, Navigate",?,ne
+24,WEB,Správa stavů aplikace v Reactu,"useContext, useReducer, správa stavů složitější aplikace",?,ne
+25,WEB,Next.js a serverové vs. klientské renderování,"Routování, server-side rendering (SSR), client-side rendering (CSR), file-based routing",?,ne
+26,WEB,ORM,"ORM, schéma, migrace databáze, dotazování přes ORM",?,ne

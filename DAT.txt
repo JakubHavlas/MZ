@@ -1,0 +1,34 @@
+PRG:		sebevědomí (ano/ne/?)	naučeno(ano/ne)
+Datové typy a pole	Strukturované datové typy, výčtový typ (enum), pole, vícerozměrná pole, jagged (zubatá) pole	?	ne
+Kolekce: pole, zásobník, fronta, slovník	Pole, zásobník (stack), fronta (queue), slovník (dictionary)	?	ne
+Podprogramy a lambda funkce	Funkce, procedury, rekurze, parametry, lambda funkce, obor platnosti proměnné	?	ne
+Souborový systém a streamy	Struktura souborového systému, práce se soubory (textové, binární), datové proudy (streamy)	ne	ne
+Verzovací systémy: Git a GitHub	Git, příkazy, větve (branch), GitHub, práce přes CLI, klientské aplikace	ano	ne
+ER model a návrh databáze	ER model, entita, relace, kandidátní klíč, primární klíč, vztahy 1:1, 1:N, N:M	ano	ne
+SQL – výběr a filtrování dat	Select, join, where, order, group, having, limit, from, …	?	ne
+Android aplikace v Kotlinu s Jetpack Compose (a lokálním uložištěm)		ne	ne
+Paralelní a asynchronní programování	Použití, výhody, async/await, thread, Task, Parallel, vracení a předávání dat mezi vlákny, synchronizace	ne	ne
+Spojové struktury a stromy	Spojové seznamy, ukazatele, stromy (binární strom)	ne	ne
+			
+			
+			
+			
+			
+			
+WEB:			
+HTML5 a sémantika	Struktura stránky, sémantické tagy v HTML5, typografie na webu	?	ne
+Tabulky v HTML a jejich stylování	Struktura tabulky, vzhled tabulky pomocí CSS, sloučení buněk (rowspan, colspan)	?	ne
+Bootstrap a návrh designu	Návrh designu ve frameworku Bootstrap, grid systém, komponenty	?	ne
+Flexbox a rozmístění prvků	Flexbox, zarovnání, rozmístění, mezery	?	ne
+CSS Grid a tvorba layoutu	CSS Grid, řádky a sloupce, rozmístění oblastí	?	ne
+Pozicování prvků a z-index	Pozicování: absolutní, relativní, sticky, fixed, obtékání textem, stacking context (z-index)	?	ne
+CSS animace a transformace	Transformace, přechody, animace klíčových snímků (keyframes)	?	ne
+REST API v ASP.NET	Implementace Rest API v ASP.NET, routování, controller, metody HTTP (GET, POST, PUT, DELETE)	?	ne
+Razor Pages - zpracování požadavku	RazorPages, GET a POST požadavky, bindování dat, návratové metody (Redirect, Page)	ne	ne
+ASP.NET Tag Helpers a formuláře	ASP.NET Tag Helpers, formuláře, vstupní prvky, validace	ne	ne
+React – komponenty a props	React komponenty (funkcionální), props, předávání callback funkcí	?	ne
+React – hooks (useState, useEffect aj.)	React hooks: useId, useState, useRef, useEffect	?	ne
+React Router	React Router, routování mezi stránkami, BrowserRouter, Route, Link, Navigate	?	ne
+Správa stavů aplikace v Reactu	useContext, useReducer, správa stavů složitější aplikace	?	ne
+Next.js a serverové vs. klientské renderování	Routování, server-side rendering (SSR), client-side rendering (CSR), file-based routing	?	ne
+ORM	ORM, schéma, migrace databáze, dotazování přes ORM	?	ne
