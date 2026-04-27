@@ -233,7 +233,7 @@
 
 /* ===== Calendar ===== */
 .calendar {
-  max-width: 960px;
+  width: min(960px, 100%);
   margin: 0 auto;
 }
 
@@ -268,7 +268,7 @@
 
 .calendar-grid {
   display: grid;
-  grid-template-columns: repeat(7, 1fr);
+  grid-template-columns: repeat(7, minmax(0, 1fr));
   gap: 2px;
   background: #e2e8f0;
   border-radius: 12px;
@@ -282,6 +282,7 @@
   padding: 10px;
   font-weight: 700;
   font-size: 0.85rem;
+  min-width: 0;
 }
 
 .day-cell {
@@ -290,6 +291,8 @@
   padding: 6px;
   cursor: pointer;
   transition: background 0.15s;
+  min-width: 0;
+  overflow: hidden;
 }
 
 .day-cell.empty {
@@ -328,6 +331,7 @@
   display: flex;
   flex-direction: column;
   gap: 2px;
+  min-width: 0;
 }
 
 .event-tag {
@@ -352,6 +356,8 @@
 }
 
 .event-title {
+  min-width: 0;
+  flex: 1;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;

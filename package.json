@@ -4,7 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "node server.js & vite",
+    "dev": "npx --yes concurrently \"npm:dev:api\" \"npm:dev:client\"",
     "dev:api": "node server.js",
     "dev:client": "vite",
     "build": "vite build",
