@@ -17,8 +17,8 @@ režim pro více uživatelů, sqllite která je na repu je jen pro jednoho uživ
 
 ## 2
 
-opravit čísla otázek a přidat grafy
+opravit čísla otázek a přidat grafy.
 
 ## 3
 
-přidat událost opakování a restday + obarvebí polí + dragable otázky na dny
+přidat událost opakování a restday + obarvebí polí + dragable otázky na dny.

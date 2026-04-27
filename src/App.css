@@ -288,8 +288,8 @@
 
 /* ===== Calendar ===== */
 .calendar {
-    max-width: 960px;
-    margin: 0 auto;
+  width: min(960px, 100%);
+  margin: 0 auto;
 }
 
 .calendar-nav {
@@ -323,29 +323,32 @@
 }
 
 .calendar-grid {
-    display: grid;
-    grid-template-columns: repeat(7, 1fr);
-    gap: 2px;
-    background: var(--border-main);
-    border-radius: 12px;
-    overflow: hidden;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+  background: var(--border-main);
+  border-radius: 12px;
+  overflow: hidden;
 }
 
 .day-header {
-    background: var(--bg-main);
-    color: var(--text-main);
-    text-align: center;
-    padding: 10px;
-    font-weight: 700;
-    font-size: 0.85rem;
+  background: var(--bg-main);
+  color: var(--text-main);
+  text-align: center;
+  padding: 10px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  min-width: 0;
 }
 
 .day-cell {
-    background: var(--bg-card);
-    min-height: 90px;
-    padding: 6px;
-    cursor: pointer;
-    transition: background 0.15s;
+  background: var(--bg-card);
+  min-height: 90px;
+  padding: 6px;
+  cursor: pointer;
+  transition: background 0.15s;
+  min-width: 0;
+  overflow: hidden;
 }
 
 .day-cell.empty {
@@ -381,9 +384,10 @@
 }
 
 .day-events {
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
 }
 
 .event-tag {
@@ -408,9 +412,11 @@
 }
 
 .event-title {
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
+  min-width: 0;
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .event-remove {
